@@ -1,4 +1,6 @@
 Welcome to the MoreTestRenamed wiki!
 
+This page has extra content, as of today!
+
 
 link:MyOtherPage[other page]
