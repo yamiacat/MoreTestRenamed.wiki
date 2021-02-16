@@ -2,5 +2,7 @@ Welcome to the MoreTestRenamed wiki!
 
 This page has extra content, as of today!
 
+How's about an edit
+
 
 link:MyOtherPage[other page]
